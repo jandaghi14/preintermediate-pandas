@@ -1,0 +1,31 @@
+customer_id,name,email,city,country,join_date
+1,John Doe,john@email.com,New York,USA,2023/01/15
+2,Jane Smith,jane@email.com,London,UK,2023/02/20
+3,Bob Wilson,bob@email.com,,USA,2023/03/10
+4,Alice Brown,alice@email.com,Paris,France,
+5,Charlie Davis,CHARLIE@EMAIL.COM,Berlin,Germany,2023/05/01
+6,Emily Johnson,emily@email.com,Toronto,Canada,2023/06/12
+7,Michael Lee,MICHAEL@EMAIL.COM,,USA,2023/06/20
+8,Sarah Miller,sarah@email.com,Sydney,Australia,
+9,David Clark,david@email.com,Chicago,USA,2023/07/05
+10,Laura White,laura@email.com,Madrid,Spain,2023/07/18
+11,Daniel King,daniel@email.com,,UK,2023/08/01
+12,Emma Hall,emma@email.com,Dublin,Ireland,2023/08/10
+13,Chris Young,CHRIS@EMAIL.COM,Boston,USA,
+14,Olivia Scott,olivia@email.com,Rome,Italy,2023/09/02
+15,James Green,james@email.com,,USA,2023/09/15
+16,Sophia Adams,sophia@email.com,Amsterdam,Netherlands,2023/10/01
+17,John Doe,john.doe@newmail.com,New York,USA,2023/10/20
+18,Ethan Baker,ETHAN@EMAIL.COM,Vienna,Austria,2023/11/05
+19,Mia Nelson,mia@email.com,Copenhagen,Denmark,
+20,Liam Carter,liam@email.com,,Canada,2023/11/25
+21,Noah Perez,noah@email.com,Mexico City,Mexico,2023/12/01
+22,Ava Turner,AVA@EMAIL.COM,San Diego,USA,2023/12/10
+23,William Parker,will@email.com,Seattle,USA,
+24,Isabella Collins,isabella@email.com,Zurich,Switzerland,2024/01/05
+25,Lucas Evans,lucas@email.com,,USA,2024/01/15
+26,Charlotte Reed,charlotte@email.com,Oslo,Norway,2024/02/01
+27,Henry Morris,HENRY@EMAIL.COM,Stockholm,Sweden,2024/02/12
+28,Amelia Cook,amelia@email.com,Helsinki,Finland,
+29,Jack Rogers,jack@email.com,,UK,2024/03/01
+30,Ella Morgan,ella@email.com,Edinburgh,UK,2024/03/10

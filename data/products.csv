@@ -1,0 +1,11 @@
+product_id,product_name,category,price
+101,Laptop,Electronics,1200
+102,Mouse,Electronics,25
+103,Desk Chair,Furniture,350
+104,Notebook,Stationery,5
+105,Monitor,Electronics,400
+106,Keyboard,Electronics,45
+107,Office Desk,Furniture,800
+108,Pen Set,Stationery,12.5
+109,Headphones,Electronics,150
+110,Bookshelf,Furniture,600
